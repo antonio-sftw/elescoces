@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elEscocés</title>
+    <meta name="description" content="blog de whisky">
+    
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet"> 
+
+    <link rel="preload" href="css/styles.css" as="style">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header"> <!-- BLOQUE HEADER -->
+        <div class="header--velo">
+            <div class="contenedor">
+                <div class="barra"> <!-- BLOQUE BARRA -->
+                    <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                        <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                    </a> <!-- FIN BLOQUE LOGO -->
+                    <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                        <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                        <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                        <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                    </nav> <!-- FIN BLOQUE NAVEGACION -->
+                </div> <!-- FIN BLOQUE BARRA -->
+            </div>
+    
+            <div class="texto"> <!-- BLOQUE TEXTO -->
+                <h2 class="no-margin">el lugar perfecto para los amantes del whisky</h2>
+                <!-- NO MARGIN es una clase que cree para quitarle el margen default que viene con los elementos-->
+                <p class="no-margin">Aprende de los expertos con los mejores tips, consejos y cursos</p>
+            </div> <!-- FIN BLOQUE TEXTO -->
+        </div>
+    </header> <!-- FIN BLOQUE HEADER -->
+
+    <main class="contenedor"> 
+        <h3 class="centrar">Contacto</h3>
+
+        <div class="contacto-background"></div> <!-- BLOQUE CONTACTO-BACKGROUND INICIO Y FIN -->
+
+        <form class="formulario"> <!-- BLOQUE FORMULARIO -->
+            <p class="formp centrar no-margin">¿Te gustaría pistear con un servidor?</p>      
+                
+            <div class="campo-especifico"> <!-- BLOQUE CAMPO-ESPECIFICO -->
+                <!-- FOR e ID es pa los ciegos -->
+                <label class="campo-especifico__label" for="nombre">Nombre y Apellido:</label>
+                <input class="campo-especifico__input" type="text" placeholder="8 caracteres min." id="nombre">
+            </div> <!-- FIN BLOQUE CAMPO-ESPECIFICO -->
+
+            <div class="uno"></div> <!-- PARA MENSAJE DE ERROR EN JS -->
+
+            <div class="campo-especifico"> <!-- BLOQUE CAMPO-ESPECIFICO -->
+                <label class="campo-especifico__label" for="email">Email:</label>
+                <!-- VALUE es el valor por defecto para iniciar -->
+                <input class="campo-especifico__input" type="email" placeholder="Email" id="email">   
+            </div> <!-- FIN BLOQUE CAMPO-ESPECIFICO -->
+
+            <div class="dos"></div> <!-- PARA MENSAJE DE ERROR EN JS -->
+        
+            <div class="campo-especifico"> <!-- BLOQUE CAMPO-ESPECIFICO -->
+                <label class="campo-especifico__label" for="mensaje">Mensaje:</label>
+                <textarea class="campo-especifico__input campo-especifico__input--textarea" id="mensaje" placeholder="10 caracteres min."></textarea>
+            </div> <!-- FIN BLOQUE CAMPO-ESPECIFICO -->
+
+            <div class="tres"></div> <!-- PARA MENSAJE DE ERROR EN JS -->
+
+            <div class="campo-boton">
+                <input class="boton boton--primario formulario__boton" type="submit" value="Enviar"> 
+            </div>
+        </form> <!-- FIN BLOQUE FORMULARIO -->
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra"> <!-- BLOQUE BARRA -->
+                <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                    <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                </a> <!-- FIN BLOQUE LOGO -->
+                <p class="footer--ad no-margin">Todos los derechos reservados.</p>
+                <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                    <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                    <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                    <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                    <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                </nav> <!-- FIN BLOQUE NAVEGACION -->
+            </div> <!-- FIN BLOQUE BARRA -->
+        </div>
+    </footer>
+
+    <!--LIBRERIA JAVASCRIPT PARA IMAGENES WEBP EN CODIGO CSS (ver styles.css)-->
+    <script src="js/modernizr.js"></script>
+    <!--ENLACE AL CODIGO JS-->
+    <!-- <script src="js/scripts_ejemplos.js"></script> -->
+    <script src="js/scripts_validacion.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elEscocés</title>
+    <meta name="description" content="blog de whisky">
+    <!-- PRELOAD -->
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap" crossorigin="crossorigin" as="font">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet"> 
+
+    <link rel="preload" href="css/styles.css" as="style">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header"> <!-- BLOQUE HEADER -->
+        <div class="header--velo">
+            <div class="contenedor">
+                <div class="barra"> <!-- BLOQUE BARRA -->
+                    <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                        <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                    </a> <!-- FIN BLOQUE LOGO -->
+                    <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                        <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                        <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                        <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                    </nav> <!-- FIN BLOQUE NAVEGACION -->
+                </div> <!-- FIN BLOQUE BARRA -->
+            </div>
+    
+            <div class="texto"> <!-- BLOQUE TEXTO -->
+                <h2 class="no-margin">el lugar perfecto para los amantes del whisky</h2>
+                <!-- NO MARGIN es una clase que cree para quitarle el margen default que viene con los elementos-->
+                <p class="no-margin">Aprende de los expertos con los mejores tips, consejos y cursos</p>
+            </div> <!-- FIN BLOQUE TEXTO -->
+        </div>
+    </header> <!-- FIN BLOQUE HEADER -->
+
+    <main class="contenedor centrar"> <!-- 2 clases -->
+        <h3>Sobre Nosotros</h3>
+
+        <div class="nosotros"> <!-- BLOQUE NOSOTROS -->
+            <div class="nosotros__imagen">
+                <picture>
+                    <source srcset="imagenes/nosotros.webp" type="image/webp" loading="lazy">
+                    <img src="imagenes/nosotros.jpg" alt="nosotros" loading="lazy">
+                </picture>
+            </div>
+
+            <div class="nosotros__texto">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae ut ea molestias?
+                    Animi dicta dignissimos dolorum, nihil aspernatur sint consequatur distinctio quod, fugit,
+                    temporibus iusto laudantium cupiditate
+                </p>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Impedit voluptas doloribus sapiente.
+                    Sint facere pariatur quia reiciendis molestias eius unde amet quas vel eligendi
+                </p>
+            </div>
+        </div> <!-- FIN BLOQUE NOSOTROS -->
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra"> <!-- BLOQUE BARRA -->
+                <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                    <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                </a> <!-- FIN BLOQUE LOGO -->
+                <p class="footer--ad no-margin">Todos los derechos reservados.</p>
+                <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                    <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                    <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                    <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                    <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                </nav> <!-- FIN BLOQUE NAVEGACION -->
+            </div> <!-- FIN BLOQUE BARRA -->
+        </div>
+    </footer>
+
+    <!--LIBRERIA JAVASCRIPT PARA IMAGENES WEBP EN CODIGO CSS (ver styles.css)-->
+    <script src="js/modernizr.js"></script>
+</body>
+</html>

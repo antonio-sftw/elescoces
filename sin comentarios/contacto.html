@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elEscocés</title>
+    <meta name="description" content="blog de whisky">
+    
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet"> 
+
+    <link rel="preload" href="css/styles.css" as="style">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header"> 
+        <div class="header--velo">
+            <div class="contenedor">
+                <div class="barra"> 
+                    <a class="logo" href="index.html"> 
+                        <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                    </a> 
+                    <nav class="navegacion"> 
+                        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                        <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                        <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                        <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                    </nav> 
+                </div> 
+            </div>
+    
+            <div class="texto"> 
+                <h2 class="no-margin">el lugar perfecto para los amantes del whisky</h2>
+                <p class="no-margin">Aprende de los expertos con los mejores tips, consejos y cursos</p>
+            </div> 
+        </div>
+    </header> 
+
+    <main class="contenedor"> 
+        <h3 class="centrar">Contacto</h3>
+
+        <div class="contacto-background"></div> 
+
+        <form class="formulario"> 
+            <p class="formp centrar no-margin">¿Te gustaría pistear con un servidor?</p>      
+                
+            <div class="campo-especifico"> 
+                
+                <label class="campo-especifico__label" for="nombre">Nombre Completo:</label>
+                <input class="campo-especifico__input" type="text" placeholder="8 caracteres min." id="nombre">
+            </div> 
+
+            <div class="uno"></div> 
+
+            <div class="campo-especifico"> 
+                <label class="campo-especifico__label" for="email">Email:</label>
+                
+                <input class="campo-especifico__input" type="email" placeholder="Email" id="email">   
+            </div> 
+
+            <div class="dos"></div> 
+        
+            <div class="campo-especifico"> 
+                <label class="campo-especifico__label" for="mensaje">Mensaje:</label>
+                <textarea class="campo-especifico__input campo-especifico__input--textarea" id="mensaje" placeholder="10 caracteres min."></textarea>
+            </div> 
+
+            <div class="tres"></div> 
+
+            <div class="campo-boton">
+                <input class="boton boton--primario formulario__boton" type="submit" value="Enviar"> 
+            </div>
+        </form> 
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra"> 
+                <a class="logo" href="index.html"> 
+                    <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                </a> 
+                <p class="footer--ad no-margin">Todos los derechos reservados.</p>
+                <nav class="navegacion"> 
+                    <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                    <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                    <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                    <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                </nav> 
+            </div> 
+        </div>
+    </footer>
+
+    <script src="js/modernizr.js"></script>    
+    <script src="js/scripts_validacion.js"></script>
+</body>
+</html>

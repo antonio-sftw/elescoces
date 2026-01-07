@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elEscocés</title>
+    <meta name="description" content="blog de whisky">
+    
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet"> 
+
+    <link rel="preload" href="css/styles.css" as="style">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header"> <!-- BLOQUE HEADER -->
+        <div class="header--velo">
+            <div class="contenedor">
+                <div class="barra"> <!-- BLOQUE BARRA -->
+                    <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                        <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                    </a> <!-- FIN BLOQUE LOGO -->
+                    <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                        <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                        <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                        <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                    </nav> <!-- FIN BLOQUE NAVEGACION -->
+                </div> <!-- FIN BLOQUE BARRA -->
+            </div>
+    
+            <div class="texto"> <!-- BLOQUE TEXTO -->
+                <h2 class="no-margin">el lugar perfecto para los amantes del whisky</h2>
+                <!-- NO MARGIN es una clase que cree para quitarle el margen default que viene con los elementos-->
+                <p class="no-margin">Aprende de los expertos con los mejores tips, consejos y cursos</p>
+            </div> <!-- FIN BLOQUE TEXTO -->
+        </div>
+    </header> <!-- FIN BLOQUE HEADER -->
+
+    <main class="contenedor"> 
+        <h3 class="centrar">Deliciosos Cocktails con Whisky</h3>
+
+        <div class="entrada-blog"> <!-- BLOQUE ENTRADA-BLOG -->
+            <div class="entrada-blog__imagen">
+                <picture>
+                    <source srcset="imagenes/blog2.webp" type="image/webp" loading="lazy">
+                    <img src="imagenes/blog2.jpg" alt="blog 2" loading="lazy">
+                </picture>
+            </div>
+
+            <div class="entrada-blog__contenido">
+                <p>
+                    Curabitur quam augue, sodales quis metus vel, tincidunt molestie tellus. Integer eu
+                    augue vel massa congue feugiat. Maecenas erat felis, hendrerit non purus non, ultricies
+                    fermentum est. Integer id rutrum dui. Suspendisse erat leo, luctus sit amet arcu vel,
+                    pellentesque dictum magna. Suspendisse rhoncus justo velit, pulvinar feugiat massa commodo
+                    eget. Aenean vitae dictum nisi. Nullam facilisis purus vitae velit faucibus, a tempus nunc
+                    congue. Suspendisse sit amet vulputate libero, a elementum arcu. 
+                </p>
+                <p>
+                    Donec quis nunc eu sem tempus consequat sed a velit. Fusce id tortor ullamcorper, laoreet
+                    ex et, ultrices orci. Nunc quis magna et felis lacinia eleifend. Nullam at sollicitudin
+                    dolor, sit amet efficitur quam. Ut lacinia et nisi nec dignissim. Sed libero nibh, aliquam
+                    ut fringilla vel, interdum at ligula. Integer a ex cursus, efficitur odio vel, dapibus erat.
+                    Curabitur et suscipit magna. Fusce augue mauris, dignissim eu posuere a, egestas ut nunc.
+                    Morbi porttitor sollicitudin ante, sed imperdiet mauris ultrices nec. 
+                </p>
+                <p>
+                    Vivamus eu laoreet ante. Morbi convallis, orci sit amet ultricies interdum, tortor
+                    est pretium ex, eu posuere dolor urna vitae nisi. Donec consectetur lectus a erat
+                    fermentum, sed sollicitudin velit rutrum. Maecenas sollicitudin rutrum hendrerit.
+                    Ut vitae egestas ante, eu dignissim velit. Nullam facilisis mattis feugiat. Cras imperdiet
+                    laoreet magna eget imperdiet. Sed dapibus mattis turpis id fringilla. Pellentesque congue,
+                    tortor non dapibus posuere, quam justo feugiat dui, ornare sagittis est justo vitae urna.
+                    Vivamus feugiat arcu diam, et molestie arcu blandit eu. Donec neque justo, tempor vitae
+                    faucibus ut, aliquet eget elit. Vivamus at nunc eros. Maecenas et risus placerat tortor
+                    volutpat facilisis. Donec imperdiet pulvinar velit, nec pharetra urna eleifend vel. 
+                </p>
+            </div>
+        </div> <!-- FIN BLOQUE ENTRADA-BLOG -->
+    </main>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra"> <!-- BLOQUE BARRA -->
+                <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                    <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                </a> <!-- FIN BLOQUE LOGO -->
+                <p class="footer--ad no-margin">Todos los derechos reservados.</p>
+                <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                    <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                    <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                    <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                    <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                </nav> <!-- FIN BLOQUE NAVEGACION -->
+            </div> <!-- FIN BLOQUE BARRA -->
+        </div>
+    </footer>
+
+    <!--LIBRERIA JAVASCRIPT PARA IMAGENES WEBP EN CODIGO CSS (ver styles.css)-->
+    <script src="js/modernizr.js"></script>
+</body>
+</html>

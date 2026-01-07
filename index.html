@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elEscocés</title>
+    <meta name="description" content="blog de whisky">
+    <!-- PREFETCH --> <!-- Precargar una pagina a la que el usuario va a pasar mas tiempo, Google Analytics -->
+    <link rel="prefetch" href="cursos.html" as="document">
+    <!-- PRELOAD -->
+    <link rel="preload" href="css/normalize.css" as="style">
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap" crossorigin="crossorigin" as="font">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet"> 
+
+    <link rel="preload" href="css/styles.css" as="style">
+    <link href="css/styles.css" rel="stylesheet">
+    <!-- WIDGET VERIFICADOR DE EDAD -->
+    <script src="https://apps.elfsight.com/p/platform.js" defer></script>
+    <div class="elfsight-app-a05d56b0-2f59-487b-a74f-0f4b04567abe"></div>
+</head> 
+
+<body>
+    <header class="header"> <!-- BLOQUE HEADER -->
+        <div class="header--velo">
+            <div class="contenedor">
+                <div class="barra"> <!-- BLOQUE BARRA -->
+                    <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                        <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                    </a> <!-- FIN BLOQUE LOGO -->
+                    <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                        <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                        <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                        <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                        <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                    </nav> <!-- FIN BLOQUE NAVEGACION -->
+                </div> <!-- FIN BLOQUE BARRA -->
+            </div>
+    
+            <div class="texto"> <!-- BLOQUE TEXTO -->
+                <h2 class="no-margin">el lugar perfecto para los amantes del whisky</h2>
+                <!-- NO MARGIN es una clase que cree para quitarle el margen default que viene con los elementos-->
+                <p class="no-margin">Aprende de los expertos con los mejores tips, consejos y cursos</p>
+            </div> <!-- FIN BLOQUE TEXTO -->
+        </div>
+    </header> <!-- FIN BLOQUE HEADER -->
+
+    <section class="section"></section>
+
+    <div class="contenedor contenido-principal"> <!-- 2 clases -->
+        <main class="blog"> <!-- BLOQUE BLOG -->
+            <h3>Nuevas Entradas</h3>
+            <!-- ETIQUETA PARA ESTRUCTURAR ARTICLE para entrada de blog o noticias -->
+            <article class="entrada"> <!-- BLOQUE ENTRADA 1 -->
+                <div class="entrada__imagen">
+                    <!--PICTURE elige la mejor opcion para cargar (webp) y si no esta disponible pss la otra-->
+                    <picture>
+                        <source srcset="imagenes/blog1.webp" type="image/webp" loading="lazy">
+                        <img src="imagenes/blog1.jpg" alt="blog 1" loading="lazy">
+                    </picture>
+                </div>
+                <div class="entrada__contenido">
+                    <h4 class="no-margin">Tipos de whisky y variantes</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, unde quasi 
+                        repellendus blanditiis culpa beatae rem obcaecati est assumenda tempora 
+                        accusamus alias dignissimos sunt architecto, vero ab, enim rerum exercitationem!
+                    </p>
+                    <!-- BLOQUE BOTON es independiente y no tiene final porque se usara en varios lados -->
+                    <a class="boton boton--primario" href="entrada1.html">Leer Articulo</a>
+                </div>
+            </article> <!-- FIN BLOQUE ENTRADA 1-->
+
+            <article class="entrada"> <!-- BLOQUE ENTRADA 2 -->
+                <div class="entrada__imagen">
+                    <picture>
+                        <source srcset="imagenes/blog2.webp" type="image/webp" loading="lazy">
+                        <img src="imagenes/blog2.jpg" alt="blog 2" loading="lazy">
+                    </picture>
+                </div>
+                <div class="entrada__contenido">
+                    <h4 class="no-margin">Deliciosos cocktails con whisky</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, unde quasi 
+                        repellendus blanditiis culpa beatae rem obcaecati est assumenda tempora 
+                        accusamus alias dignissimos sunt architecto, vero ab, enim rerum exercitationem!
+                    </p>
+                    <!-- BLOQUE BOTON es independiente y no tiene final porque se usara en varios lados -->
+                    <a class="boton boton--primario" href="entrada2.html">Leer Articulo</a>
+                </div>
+            </article> <!-- FIN BLOQUE ENTRADA 2 -->
+
+            <article class="entrada"> <!-- BLOQUE ENTRADA 3 -->
+                <div class="entrada__imagen">
+                    <picture>
+                        <source srcset="imagenes/blog3.webp" type="image/webp" loading="lazy">
+                        <img src="imagenes/blog3.jpg" alt="blog 3" loading="lazy">
+                    </picture>
+                </div>
+                <div class="entrada__contenido">
+                    <h4 class="no-margin">10 Beneficios del whisky para la salud</h4>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, unde quasi 
+                        repellendus blanditiis culpa beatae rem obcaecati est assumenda tempora 
+                        accusamus alias dignissimos sunt architecto, vero ab, enim rerum exercitationem!
+                    </p>
+                    <!-- BLOQUE BOTON es independiente y no tiene final porque se usara en varios lados -->
+                    <a class="boton boton--primario" href="entrada3.html">Leer Articulo</a>
+                </div>
+            </article> <!-- FIN BLOQUE ENTRADA 3 -->
+        </main> <!-- FIN BLOQUE BLOG -->
+
+        <!-- ETIQUETA PARA ESTRUCTURAR ASIDE para barra lateral lado izq o der -->
+        <aside class="aside"> <!-- BLOQUE SIDEBAR -->
+            <h3>Nuestros Cursos y Talleres</h3>
+            <!-- ETIQUETA PARA ESTRUCTURAR UL (unordered list) para una lista de elementos, OL es con numeros y -->
+            <!-- DL (description list) para lista descriptiva con DT (term) y DD (description) -->
+            <ul class="cursos no-padding"> <!-- 2 clases --> <!-- BLOQUE CURSOS -->
+                <!-- LI significa elemento de lista, es como los links a dentro de un nav -->
+                <li class="widget-curso"> <!-- BLOQUE WIDGET-CURSO 1 -->
+                    <h4 class="no-margin">Producción de Whisky Artesanal</h4>
+                    <p class="widget-curso__label">Precio: <span class="widget-curso__span">$199</span></p>
+                    <p class="widget-curso__label">Cupo: <span class="widget-curso__span">20</span></p>
+                    <a class="boton boton--secundario" href="cursos.html">Más Información</a>
+                </li> <!-- FIN BLOQUE WIDGET-CURSO 1 -->
+
+                <li class="widget-curso"> <!-- BLOQUE WIDGET-CURSO 2 -->
+                    <h4 class="no-margin">Formación de Catadores</h4>
+                    <p class="widget-curso__label">Precio: <span class="widget-curso__span">Gratis</span></p>
+                    <p class="widget-curso__label">Cupo: <span class="widget-curso__span">12</span></p>
+                    <a class="boton boton--secundario" href="cursos.html">Más Información</a>
+                </li> <!-- FIN BLOQUE WIDGET-CURSO 2 -->
+            </ul> <!-- FIN BLOQUE CURSOS -->
+        </aside> <!-- FIN BLOQUE SIDEBAR -->
+    </div>
+
+    <footer class="footer">
+        <div class="contenedor">
+            <div class="barra"> <!-- BLOQUE BARRA -->
+                <a class="logo" href="index.html"> <!-- BLOQUE LOGO -->
+                    <h1 class="logo__nombre no-margin centrar">el<span class="logo__nombre--negrita">Escocés</span></h1>
+                </a> <!-- FIN BLOQUE LOGO -->
+                <p class="footer--ad no-margin">Todos los derechos reservados.</p>
+                <nav class="navegacion"> <!-- BLOQUE NAVEGACION -->
+                    <a class="navegacion__enlace" href="nosotros.html">Nosotros</a>
+                    <a class="navegacion__enlace" href="cursos.html">Cursos</a>
+                    <a class="navegacion__enlace" href="contacto.html">Contacto</a>
+                    <a class="navegacion__enlace" href="https://www.bodegasalianza.com/whisky" target="_blank">Comprar</a>
+                </nav> <!-- FIN BLOQUE NAVEGACION -->
+            </div> <!-- FIN BLOQUE BARRA -->
+        </div>
+    </footer>
+
+    <!--LIBRERIA JAVASCRIPT PARA IMAGENES WEBP EN CODIGO CSS (ver styles.css)-->
+    <script src="js/modernizr.js"></script>
+    <script src="js/scripts_fecha.js"></script>
+</body>
+</html>
